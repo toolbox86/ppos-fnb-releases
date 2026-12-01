@@ -4,7 +4,7 @@
 **Gọi món, tính tiền ngay trên máy của quán.** PPOS-FnB chạy trên máy quầy của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên gọi món tại bàn và bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.3-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.4-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
@@ -12,6 +12,18 @@
 
 - **Tải bản cài đặt mới nhất:** vào mục **[Releases](https://github.com/toolbox86/ppos-fnb-releases/releases)** của kho này và tải file `PPOS-FnB.exe`.
 - **Trang giới thiệu & bảng giá:** [fnb.pposoffline.com](https://fnb.pposoffline.com)
+
+
+## 🆕 Có gì mới trong bản v1.0.4
+
+
+- **Kho hóa đơn điện tử mới** — mục **Đơn hàng → Hóa đơn điện tử** gom mọi hóa đơn điện tử đã xuất về một chỗ: tra cứu theo số hóa đơn, lọc theo trạng thái, thấy rõ hóa đơn nào đã gửi email cho khách.
+- **In hóa đơn điện tử ngay tại quầy** — nút **In HĐĐT** trong chi tiết đơn và trong Kho, in đúng bản PDF hóa đơn gốc.
+- **Tải PDF từng hóa đơn** để gửi khách khi cần; **tải XML hàng loạt** một lần cho nhiều hóa đơn và **xuất Excel danh sách** để đối soát với kế toán.
+- **Thiết lập tính thuế dễ chọn đúng ngành hơn** — thêm dòng chú thích giúp quán ăn, cà phê, trà sữa chọn đúng nhóm ngành nghề.
+- **Cách lên 1.0.4:** máy đang dùng bản 1.0 trở lên sẽ thấy thông báo có phiên bản mới **ngay trong phần mềm** — bấm **Cập nhật ngay** là xong, không phải tải lại file cài đặt. Khách mới tải file `PPOS-FnB.exe` của bản này. **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
+
+Xem chi tiết: [Release v1.0.4](https://github.com/toolbox86/ppos-fnb-releases/releases/tag/v1.0.4)
 
 
 ## 🆕 Có gì mới trong bản v1.0.3
