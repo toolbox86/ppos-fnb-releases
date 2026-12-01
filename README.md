@@ -4,7 +4,7 @@
 **Gọi món, tính tiền ngay trên máy của quán.** PPOS-FnB chạy trên máy quầy của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên gọi món tại bàn và bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.4-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.5-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
@@ -12,6 +12,19 @@
 
 - **Tải bản cài đặt mới nhất:** vào mục **[Releases](https://github.com/toolbox86/ppos-fnb-releases/releases)** của kho này và tải file `PPOS-FnB.exe`.
 - **Trang giới thiệu & bảng giá:** [fnb.pposoffline.com](https://fnb.pposoffline.com)
+
+
+## 🆕 Có gì mới trong bản v1.0.5
+
+
+- **Bàn & khu vực làm mới** — bàn hiển thị bằng hình bàn theo đúng số chỗ ngồi: nhìn là biết bàn lớn bàn nhỏ, bàn trống hay đang có khách.
+- **Chế độ trạng thái bàn (tự bật/tắt)** — bàn đang phục vụ hiện thêm thời gian khách đã ngồi và tiền tạm tính; quán đông bàn có thể tắt để xem thẻ bàn dạng gọn.
+- **Tạo bàn nhanh khi mới cài đặt** — khai số lượng, tiền tố và số bắt đầu là phần mềm sinh đủ bàn cho cả khu vực.
+- **Cho bàn "Ngừng hoạt động" tạm thời** — bàn hỏng hoặc khu vực đang sửa ẩn khỏi sơ đồ bán hàng thay vì phải xóa hẳn.
+- **Sắp xếp lại thứ tự bàn** ngay trong màn thiết lập; **khung giờ phụ thu** nhập theo từng hàng rõ ràng, kèm dòng tóm tắt dễ kiểm tra.
+- **Cách lên 1.0.5:** máy đang dùng bản 1.0 trở lên sẽ thấy thông báo có phiên bản mới **ngay trong phần mềm** — bấm **Cập nhật ngay** là xong, không phải tải lại file cài đặt. Khách mới tải file `PPOS-FnB.exe` của bản này. **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
+
+Xem chi tiết: [Release v1.0.5](https://github.com/toolbox86/ppos-fnb-releases/releases/tag/v1.0.5)
 
 
 ## 🆕 Có gì mới trong bản v1.0.4
