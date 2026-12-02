@@ -4,7 +4,7 @@
 **Gọi món, tính tiền ngay trên máy của quán.** PPOS-FnB chạy trên máy quầy của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên gọi món tại bàn và bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.7-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.8-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
@@ -12,6 +12,20 @@
 
 - **Tải bản cài đặt mới nhất:** vào mục **[Releases](https://github.com/toolbox86/ppos-fnb-releases/releases)** của kho này và tải file `PPOS-FnB.exe`.
 - **Trang giới thiệu & bảng giá:** [fnb.pposoffline.com](https://fnb.pposoffline.com)
+
+
+## 🆕 Có gì mới trong bản v1.0.8
+
+
+- **Thêm sản phẩm theo loại** — bấm "Thêm hàng mới" là chọn ngay Hàng đóng gói bán lại (Coca, bánh kẹo…) hoặc Món chế biến tại quán (trà sữa, mì cay…), kèm lối thêm Bán thành phẩm, Nguyên liệu, Dịch vụ. Máy tự xếp nhóm thuế, điền sẵn đơn vị và chỉ hiện những ô cần cho loại đó — chủ quán không phải nghĩ tới thuế.
+- **Khai thực đơn nhanh hơn** — nút "Lưu & thêm tiếp" khi khai nhiều món cùng loại; đang khai định lượng mà thiếu nguyên liệu thì tạo mới ngay tại chỗ.
+- **Nguyên liệu có loại riêng** — chỉ để nấu, không hiện ở màn bán hàng; danh sách sản phẩm lọc được theo loại món và có mục "Chưa có định lượng" để rà soát món chưa khai công thức. Form sản phẩm chia 4 nhóm gọn gàng, hiện luôn giá vốn món và % food cost.
+- **Mẻ sản xuất có hạn dùng theo giờ** — mẻ sắp hết hạn được cảnh báo, mẻ hết hạn tự ngừng bán và xuất hủy được đúng mẻ đó.
+- **Xuất hủy có duyệt PIN** — phiếu từ 200.000đ trở lên cần quản lý duyệt bằng PIN (mức tiền chỉnh được), hủy phiếu cần PIN ở cả hai màn phiếu kho, cả hai loại phiếu in được có chỗ ký tên.
+- **Excel mang đủ dữ liệu FnB** — loại món, định lượng, topping, cỡ, thuế suất khi xuất/nhập; quán mới được gợi ý sẵn 8 nhóm hàng mẫu.
+- **Cách lên 1.0.8:** máy đang dùng bản 1.0 trở lên sẽ thấy thông báo có phiên bản mới **ngay trong phần mềm** — bấm **Cập nhật ngay** là xong, không phải tải lại file cài đặt. Khách mới tải file `PPOS-FnB.exe` của bản này. **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
+
+Xem chi tiết: [Release v1.0.8](https://github.com/toolbox86/ppos-fnb-releases/releases/tag/v1.0.8)
 
 
 ## 🆕 Có gì mới trong bản v1.0.7
