@@ -4,7 +4,7 @@
 **Gọi món, tính tiền ngay trên máy của quán.** PPOS-FnB chạy trên máy quầy của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên gọi món tại bàn và bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.5-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.6-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
@@ -12,6 +12,18 @@
 
 - **Tải bản cài đặt mới nhất:** vào mục **[Releases](https://github.com/toolbox86/ppos-fnb-releases/releases)** của kho này và tải file `PPOS-FnB.exe`.
 - **Trang giới thiệu & bảng giá:** [fnb.pposoffline.com](https://fnb.pposoffline.com)
+
+
+## 🆕 Có gì mới trong bản v1.0.6
+
+
+- **Sửa lỗi đồng bộ cấu hình** — thay đổi ở màn Bàn & khu vực và các màn cài đặt nay được giữ lại chắc chắn khi nhiều thiết bị cùng làm việc, không còn bị mất khi một máy khác vừa bán hàng xong.
+- **Thêm bàn hàng loạt rõ ràng hơn** — nhập sai số lượng sẽ báo để sửa ngay, không tạo bàn sai; tiền tố có sẵn số ở cuối (ví dụ "Bàn 9") sinh tên nối tiếp đúng thứ tự.
+- **Thẻ bàn đang có khách ở màn thiết lập** có nền cam nhạt nổi bật, dễ nhìn như ở sơ đồ bán hàng.
+- **Tăng cường ổn định** đồng bộ giữa máy quầy và điện thoại.
+- **Cách lên 1.0.6:** máy đang dùng bản 1.0 trở lên sẽ thấy thông báo có phiên bản mới **ngay trong phần mềm** — bấm **Cập nhật ngay** là xong, không phải tải lại file cài đặt. Khách mới tải file `PPOS-FnB.exe` của bản này. **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
+
+Xem chi tiết: [Release v1.0.6](https://github.com/toolbox86/ppos-fnb-releases/releases/tag/v1.0.6)
 
 
 ## 🆕 Có gì mới trong bản v1.0.5
