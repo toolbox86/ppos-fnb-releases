@@ -4,7 +4,7 @@
 **Gọi món, tính tiền ngay trên máy của quán.** PPOS-FnB chạy trên máy quầy của quán: máy quầy làm máy chủ trong quán, điện thoại của nhân viên gọi món tại bàn và bán chung một kho qua mạng Wi-Fi nội bộ — mất mạng vẫn bán bình thường, dữ liệu luôn nằm trên máy của quán.
 
 
-![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.6-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
+![Phiên bản](https://img.shields.io/badge/phiên_bản-v1.0.7-blue) ![Windows](https://img.shields.io/badge/Windows-10%2F11-blue) ![Gói Free](https://img.shields.io/badge/Free-miễn_phí_vĩnh_viễn-green)
 
 
 ## ⬇️ Tải về
@@ -12,6 +12,18 @@
 
 - **Tải bản cài đặt mới nhất:** vào mục **[Releases](https://github.com/toolbox86/ppos-fnb-releases/releases)** của kho này và tải file `PPOS-FnB.exe`.
 - **Trang giới thiệu & bảng giá:** [fnb.pposoffline.com](https://fnb.pposoffline.com)
+
+
+## 🆕 Có gì mới trong bản v1.0.7
+
+
+- **Phiếu sản xuất có giao diện mới** — danh sách theo ngày với mã phiếu, xem chi tiết trong hộp thoại, ghi rõ số lượng dự kiến và thực tế làm được, giá trị nguyên liệu của từng mẻ.
+- **Hủy phiếu có dấu vết** — phiếu sản xuất làm sai hủy được để hoàn lại nguyên liệu vào kho, phiếu vẫn giữ trong danh sách với trạng thái Đã hủy, không xóa mất dấu vết.
+- **Xuất hủy / hao hụt mạnh hơn hẳn** — một phiếu hủy được nhiều mặt hàng cùng lúc, chọn đúng lô hàng cần hủy, tổng giá trị hao hụt hiện rõ và có thống kê theo từng lý do (hết hạn, nấu thừa cuối ngày, hư hỏng...).
+- **Báo cáo quán ăn** có thêm giá trị xuất hủy trong kỳ để đối chiếu chênh lệch kho.
+- **Cách lên 1.0.7:** máy đang dùng bản 1.0 trở lên sẽ thấy thông báo có phiên bản mới **ngay trong phần mềm** — bấm **Cập nhật ngay** là xong, không phải tải lại file cài đặt. Khách mới tải file `PPOS-FnB.exe` của bản này. **Dữ liệu bán hàng giữ nguyên tuyệt đối.**
+
+Xem chi tiết: [Release v1.0.7](https://github.com/toolbox86/ppos-fnb-releases/releases/tag/v1.0.7)
 
 
 ## 🆕 Có gì mới trong bản v1.0.6
